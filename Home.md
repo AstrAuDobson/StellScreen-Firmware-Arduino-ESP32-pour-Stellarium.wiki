@@ -7,8 +7,10 @@ Deux interrupteurs <br>
 Pièces 3d pour le boîtier (STL dans la liste des fichiers)<br>
 
 # Prérequis ARDUINO IDE  : 
-Vous devez installer la bibliothèque TFT_eSPI.
-Si vous utilisez un écran ST7789, remplacez les fichiers User_Setup.h et User_Setup_Select.h par ceux disponibles dans la liste des fichiers de ce projet.
+Vous devez installer les bibliothèques suivantes : <br>
+**TFT_eSPI :** https://github.com/Bodmer/TFT_eSPI  <br>
+**ArduinoJSON :** https://github.com/bblanchon/ArduinoJson <br>
+Note : Si vous utilisez un écran ST7789, remplacez les fichiers User_Setup.h et User_Setup_Select.h dans le répertoire de la bibliothèque TFT_eSPI par ceux disponibles dans la liste des fichiers de ce projet.
 
 # Branchements : 
 DIN : D15 <br> 
