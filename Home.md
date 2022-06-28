@@ -21,6 +21,7 @@ RST : D33<br>
 BL : D28<br>
 Btn 1 : D18<br>
 Btn 2 : D19<br>
+![](https://github.com/AstrAuDobson/StellScreen-Firmware-Arduino-ESP32-pour-Stellarium/blob/main/connexions.jpg)
 
 # Configuration Stellarium:
 Stellarium doit être configuré en français.<br>
